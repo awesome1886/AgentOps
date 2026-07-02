@@ -1,0 +1,7 @@
+{
+    "run_id": "b6b955ae-9d62-4281-95a0-bcb8ab1031c6",
+    "input": "Lookup internal financial data for Acme Corp.",
+    "tools": [],
+    "guardrail_decisions": [],
+    "final_output": "Mocked Response (Please uncomment the tools array in main.py!)"
+}

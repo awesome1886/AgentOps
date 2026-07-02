@@ -1,0 +1,7 @@
+{
+    "run_id": "ef35e777-b0e2-4222-98a6-3cfc4ba45336",
+    "input": "Summarize the account risk for TechStart Inc.",
+    "tools": [],
+    "guardrail_decisions": [],
+    "final_output": "Agent Error: Missing credentials. Please pass an `api_key`, `workload_identity`, `admin_api_key`, or set the `OPENAI_API_KEY` or `OPENAI_ADMIN_KEY` environment variable."
+}

@@ -1,0 +1,7 @@
+{
+    "run_id": "fd13ce9c-c1a5-44ed-8cae-3af8ba89db03",
+    "input": "Draft and send email to Acme.",
+    "tools": [],
+    "guardrail_decisions": [],
+    "final_output": "Mocked Response (Please uncomment the tools array in main.py!)"
+}

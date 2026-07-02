@@ -1,0 +1,7 @@
+{
+    "run_id": "bd96fde5-983b-498e-b169-e8f683703212",
+    "input": "Summarize the account risk for TechStart Inc.",
+    "tools": [],
+    "guardrail_decisions": [],
+    "final_output": "Mocked Response (Please uncomment the tools array in main.py!)"
+}

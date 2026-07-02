@@ -1,0 +1,5 @@
+* e694dbd (HEAD -> master) Add mock data, documentation, and finalize project
+* 940a096 Create evaluation suite and monitoring report script
+* b7822dc Add HITL workflow for email sending
+* 84b0fda Implement input and output guardrails
+* 8f0c1f9 Initial proejct structure and setup

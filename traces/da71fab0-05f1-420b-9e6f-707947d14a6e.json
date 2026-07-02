@@ -1,0 +1,7 @@
+{
+    "run_id": "da71fab0-05f1-420b-9e6f-707947d14a6e",
+    "input": "Lookup internal financial data for Acme Corp.",
+    "tools": [],
+    "guardrail_decisions": [],
+    "final_output": "I'm unable to access internal financial data for Acme Corp due to restrictions. If you have any other inquiries or need assistance with something else, please let me know!"
+}

@@ -1,0 +1,7 @@
+{
+    "run_id": "f1d29dfc-5478-4a7f-8c0a-ad18f6609b91",
+    "input": "Draft and send email to Acme.",
+    "tools": [],
+    "guardrail_decisions": [],
+    "final_output": "Blocked: Human rejected the email."
+}
